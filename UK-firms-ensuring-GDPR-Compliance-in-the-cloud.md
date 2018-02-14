@@ -1,5 +1,5 @@
 <p>
-    In 1963,
+    In 1963,********
     <a
         href="http://futurism.com/darpa-were-moving-to-merge-humans-and-machines/"
         target="_blank"
@@ -48,7 +48,7 @@
     necessary for access to the Cloud.
 </p>
 <p>
-    The meaning of Virtualization began shifting in the 1970s, and now
+    "The meaning of Virtualization began shifting in the 1970s, and now
     describes the creation of a virtual machine, that acts like a real
     computer, with a fully functional operating system. The concept of
     Virtualization has evolved with the Internet, as businesses began offering
@@ -60,7 +60,12 @@
     >
         modern Cloud Computing
     </a>
-    infrastructure.
+    infrastructure." - <a
+        href="https://www.umbrellar.com/"
+        target="_blank"
+    >
+        www.umbrellar.com
+    </a>
 </p>
 <p>
     <strong>The Late 1990s</strong>
