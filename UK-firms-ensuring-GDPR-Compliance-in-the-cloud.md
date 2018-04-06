@@ -271,7 +271,12 @@ Oracle introduced the    <a href="http://cloud.oracle.com/home" target="_blank">
     The situation, however, leads to a bit of a dilemma.
 </p>
 <p>
-<p> "Using a cloud based system to connect suppliers and customers can help streamline operations and keep data security high. We use specialist software and cloud computing to help business work fast and smarter and be able to keep track of all stock and orders." - [Xedi.com](http://xedi.com/) Business Streamline Specialists
+<p> "Using a cloud based system to connect suppliers and customers can help streamline operations and keep data security high. We use specialist software and cloud computing to help business work fast and smarter and be able to keep track of all stock and orders." -   <a
+        href="http://xedi.com/"
+        target="_blank"
+    >
+        Xedi.com
+    </a> Business Streamline Specialists
 
 
     Over time, Public Cloud Computing companies, who are intensely competitive,
