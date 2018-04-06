@@ -271,22 +271,14 @@ Oracle introduced the    <a href="http://cloud.oracle.com/home" target="_blank">
     The situation, however, leads to a bit of a dilemma.
 </p>
 <p>
-<p> "Using a cloud based system to connect suppliers and customers can help streamline operations and keep data security high. We use specialist software and cloud computing to help business work fast and smarter and be able to keep track of all stock and orders." - [Xedi.com](http://www.xedi.com) Business Streamline Specialists
+<p> "Using a cloud based system to connect suppliers and customers can help streamline operations and keep data security high. We use specialist software and cloud computing to help business work fast and smarter and be able to keep track of all stock and orders." - [Xedi.com](http://xedi.com/) Business Streamline Specialists
 
 
     Over time, Public Cloud Computing companies, who are intensely competitive,
     will expand their scalability and lower prices. Many Private Cloud owners
     will probably not be able to keep up, after having invested a small fortune
     in their own system. One must also add to the equation the Amazon Web
-    Services “
-    <a
-        href="http://www.newsfactor.com/news/implications-of-AWS-Outage-/story.xhtml"
-        target="_blank"
-    >
-        Cloud outage
-    </a>
-    ,” causing client websites to become inaccessible, or difficult to work
+    Services causing client websites to become inaccessible, or difficult to work
     with, for several hours. It must also be understood a Private Cloud could
     suffer the same kind of problem, quite possibly with a longer outage.
 </p>
-````
